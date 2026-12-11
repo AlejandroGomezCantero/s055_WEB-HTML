@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff5f8;
+  color: #4a2c2a;
+  text-align: center;
+}
+
+header {
+  background: aqua;
+  padding: 15px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer {
+  background: aqua;
+  padding: 10px;
+  font-size: 14px;
+}
